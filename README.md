@@ -56,15 +56,15 @@ brew install gum
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/sit.git
-cd sit
+git clone https://github.com/pain-in-the-bhat/meditate-cli.git
+cd meditate-cli
 chmod +x sit
 ```
 
 Optional:
 
 ```bash
-mv sit /usr/local/bin/
+mv meditate-cli /usr/local/bin/
 ```
 
 Now you can run:
