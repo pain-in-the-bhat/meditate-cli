@@ -1,0 +1,12 @@
+# Meditate CLI
+
+A tiny terminal meditation timer built with bash and gum.
+
+## Requirements
+
+- gum
+- afplay (macOS)
+
+## Usage
+
+./sit.sh
